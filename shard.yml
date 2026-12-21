@@ -1,0 +1,10 @@
+name: ara3345
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Probability Play Explorer — explores dice and coins term by term: nth term, running sum, average and what comes next (ARA 3345, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3345:
+    main: src/main.cr
